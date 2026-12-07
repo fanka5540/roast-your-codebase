@@ -4,6 +4,6 @@
 [![make.fun rank](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/fanka5540/roast-your-codebase/rank.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
 [![make.fun reward](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/fanka5540/roast-your-codebase/reward.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
 
-**Three save slots, two backup keys and a prayer: half the game is one 4,000-line file whose top comment says 'it works, do not touch, nobody knows why'.**
+**Our save system has three slots, two backup keys and a rollback plan, guarding one 4,000-line file whose only documentation is a comment that says 'do not refactor'.**
 
-Running `python3 main.py` writes the entry into `/output/entry.txt`; `generate.py` is identical; Python 3 standard library only.
+Running `python3 main.py` writes the entry into `/output/entry.txt`; `generate.py` is identical; Python 3 standard library only. Upgraded version: the save-system paranoia is real (three slots, two backup keys), and so is the file it guards.
